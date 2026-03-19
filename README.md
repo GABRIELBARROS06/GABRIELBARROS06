@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Gabriel
 
-<!--
-**GABRIELBARROS06/GABRIELBARROS06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de ADS (3º semestre)  
+💻 Técnico em Desenvolvimento de Sistemas - SENAI  
 
-Here are some ideas to get you started:
+🚀 Desenvolvedor Back-end em formação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tecnologias
+
+- Python
+- JavaScript
+- SQL
+- HTML & CSS
+- Git & GitHub
+
+---
+
+## 📂 Projetos em destaque
+
+- 🔥 Sinalibras (TCC SENAI)
+- 💻 Sistema de Números em Python
+- 🔜 API de usuários
+
+---
+
+## 🎯 Objetivo
+
+Busco estágio em desenvolvimento para evoluir e contribuir com soluções reais.
