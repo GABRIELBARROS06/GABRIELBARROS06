@@ -3,7 +3,7 @@
 🎓 Estudante de ADS (3º semestre)  
 💻 Técnico em Desenvolvimento de Sistemas - SENAI  
 
-🚀 Desenvolvedor Back-end em formação
+🚀Desenvolvedor Back-end em formação com foco em dados
 
 ---
 
