@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Gabriel
 
-🎓 Estudante de ADS (3º semestre)  
+🎓 Estudante de ADS (3º semestre) - UNIP
 💻 Técnico em Desenvolvimento de Sistemas - SENAI  
 
 🚀Desenvolvedor Back-end em formação com foco em dados
